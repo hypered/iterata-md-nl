@@ -7,4 +7,4 @@ The French ones are in `iterata-md`, which describes the format.
 
 This repository contains 94090 legislative texts.
 
-Last updated: 2026-12-01.
+Last updated: 2026-12-02.
